@@ -7,7 +7,6 @@ from config import ARRANGEMENTER, TIDSSONE
 from hjelper import parse_tidspunkt
 from sider import registrering, runder, totaloversikt, leaderboard
 
-
 def render_arrangement(arrangement_id: int, arrangement_navn: str):
     with st.container():
         arrangement = lagring.les_arrangement(arrangement_id)
